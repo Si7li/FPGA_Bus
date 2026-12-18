@@ -1,0 +1,7 @@
+# ModelSim generated files
+sim/work/
+sim/transcript
+sim/*.wlf
+sim/wlft*
+sim/*.cr.mti
+sim/modelsim.ini
